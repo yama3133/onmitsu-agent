@@ -54,8 +54,12 @@ export class OnmitsuStack extends cdk.Stack {
     runtimeExecutionRole.addToPolicy(
       new iam.PolicyStatement({
         actions: ["bedrock:InvokeModel", "bedrock:InvokeModelWithResponseStream"],
+        // クロスリージョン推論プロファイル(us.*)はリクエストを複数リージョンの
+        // 基盤モデルへ転送するため、IAM評価は転送先の foundation-model ARN
+        // （リージョン非依存・"us."プレフィックスなし）に対して行われる。
+        // そのため foundation-model 側はリージョンをワイルドカードにする必要がある。
         resources: [
-          `arn:aws:bedrock:${this.region}::foundation-model/${bedrockModelId}`,
+          "arn:aws:bedrock:*::foundation-model/*",
           `arn:aws:bedrock:${this.region}:${this.account}:inference-profile/*`,
         ],
       }),
