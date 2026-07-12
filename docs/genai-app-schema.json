@@ -1,0 +1,29 @@
+{
+  "target_url": {
+    "type": "text",
+    "title": "調査対象URL",
+    "desc": "覆面調査を行うフォームのURL。既定では隠密が持つ模擬行政フォームを対象にしてください。実在の行政・自治体サイトを対象にする場合は、事前に運用者の許可を得たうえで指定してください。",
+    "required": true,
+    "default_value": "https://<デプロイ後のmock-formのURL>/apply/step1"
+  },
+  "persona_key": {
+    "type": "select",
+    "title": "調査ペルソナ",
+    "desc": "覆面調査員が演じるペルソナを選択してください。",
+    "required": true,
+    "items": [
+      { "title": "急いでいる共働き親", "value": "busy_parent" },
+      { "title": "操作に不慣れな高齢者", "value": "elderly" },
+      { "title": "弱視・拡大表示ユーザー", "value": "low_vision" },
+      { "title": "日本語学習中の外国人住民", "value": "non_native" }
+    ],
+    "default_value": "busy_parent"
+  },
+  "goal": {
+    "type": "textarea",
+    "title": "達成させたい目標",
+    "desc": "このペルソナとして達成させたい申請手続きのゴールを記載してください。",
+    "required": true,
+    "default_value": "子育て応援臨時給付金の申請を完了する"
+  }
+}

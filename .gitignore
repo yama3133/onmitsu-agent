@@ -1,0 +1,21 @@
+# Node
+node_modules/
+.next/
+npm-debug.log*
+
+# CDK
+infra/cdk.out/
+infra/dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# 出力・一時ファイル
+onmitsu_output/
+*.env
+.env.local
+.DS_Store
