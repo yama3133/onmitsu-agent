@@ -7,6 +7,11 @@ UX・アクセシビリティ上の詰まりを自動でレポートする覆面
 外部REST APIを「行政実務用AIアプリ」として登録・実行できる仕組みを持っていることに着想し、
 AgentCore Runtime + Strands Agents で実装したエージェントを源内に接続できる構成にしている。
 
+## 本番URL
+
+- 模擬行政フォーム: https://mock-form-sigma.vercel.app
+- 隠密API（源内登録用）: `POST/GET` エンドポイントは `cdk deploy` の出力（`ApiUrl`）を参照。x-api-key必須
+
 ## 免責事項
 
 - `mock-form/` は本プロジェクトのUX調査用に作成した**架空の**模擬行政サイト。実在の省庁・給付金制度・行政機関とは一切関係ない。

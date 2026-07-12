@@ -4,7 +4,7 @@
     "title": "調査対象URL",
     "desc": "覆面調査を行うフォームのURL。既定では隠密が持つ模擬行政フォームを対象にしてください。実在の行政・自治体サイトを対象にする場合は、事前に運用者の許可を得たうえで指定してください。",
     "required": true,
-    "default_value": "https://<デプロイ後のmock-formのURL>/apply/step1"
+    "default_value": "https://mock-form-sigma.vercel.app/apply/step1"
   },
   "persona_key": {
     "type": "select",
